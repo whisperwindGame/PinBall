@@ -1,0 +1,4 @@
+arcade>=3.0.0
+pyglet>=2.0.15
+numpy>=1.26.0
+pillow>=10.0.0
